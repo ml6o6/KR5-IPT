@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Генератор паролей</h1>
+
+      <div class="card">
+        <label>
+          Длина:
+          <input id="length" type="number" min="4" max="64" value="12" />
+        </label>
+
+        <label
+          ><input id="upper" type="checkbox" checked /> Верхний регистр</label
+        >
+        <label
+          ><input id="lower" type="checkbox" checked /> Нижний регистр</label
+        >
+        <label><input id="digits" type="checkbox" checked /> Цифры</label>
+        <label><input id="symbols" type="checkbox" /> Символы</label>
+
+        <button id="generateBtn">Сгенерировать</button>
+
+        <div class="result">
+          <span>Пароль:</span>
+          <code id="result">—</code>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>История (последние 10)</h2>
+        <ol id="history"></ol>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

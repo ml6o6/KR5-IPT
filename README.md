@@ -1,4 +1,4 @@
-# Password Generator (Express)
+# Password Generator
 
 Express-приложение для генерации паролей с настраиваемыми параметрами.
 Возможности
